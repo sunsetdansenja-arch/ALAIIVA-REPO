@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alaiiva - Wireframe</title>
+    <style>
+        /* Base Styles - Grayscale Theme */
+        :root {
+            --bg-color: #f4f4f4;
+            --container-bg: #ffffff;
+            --text-main: #333333;
+            --text-muted: #777777;
+            --border-color: #dddddd;
+            --placeholder-bg: #cccccc;
+            --btn-bg: #555555;
+            --btn-hover: #222222;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 60px 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        h1, h2, h3 {
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--btn-bg);
+            color: #fff;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: var(--btn-hover);
+        }
+
+        /* Image Placeholder */
+        .img-placeholder {
+            background-color: var(--placeholder-bg);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-weight: bold;
+            border-radius: 8px;
+        }
+
+        /* Navbar */
+        header {
+            background-color: var(--container-bg);
+            border-bottom: 1px solid var(--border-color);
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 500;
+        }
+
+        /* Hero Section */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background-color: #e0e0e0;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        /* Grids */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 40px;
+            align-items: center;
+        }
+
+        /* Cards */
+        .card {
+            background: var(--container-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            text-align: center;
+            padding-bottom: 20px;
+        }
+
+        .card .img-placeholder {
+            height: 200px;
+            border-radius: 8px 8px 0 0;
+            margin-bottom: 15px;
+        }
+
+        .card h3 {
+            padding: 0 15px;
+        }
+
+        .card p {
+            padding: 0 15px;
+            font-size: 14px;
+        }
+
+        /* Digital Products Special Layout */
+        .digital-card {
+            background: #ebebeb;
+            border: 2px dashed var(--text-muted);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--text-main);
+            color: #fff;
+            text-align: center;
+            padding: 30px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo">ALAIIVA</div>
+            <nav>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#trips">Trips</a></li>
+                    <li><a href="#custom">Custom Itinerary</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#digital">Digital Guides</a></li>
+                    <li><a href="#shop">Merch</a></li>
+                </ul>
+            </nav>
+            <a href="#" class="btn">User Dashboard</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Explore Beyond Boundaries</h1>
+            <p>Your ultimate travel agency for curated trips, customized itineraries, and expert travel guides.</p>
+            <a href="#trips" class="btn">See Open Trips</a>
+            <a href="#custom" class="btn" style="background: transparent; color: var(--text-main); border: 1px solid var(--text-main); margin-left: 10px;">Plan Custom Trip</a>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <div class="grid-2">
+            <div class="img-placeholder" style="height: 350px;">About Image Placeholder</div>
+            <div>
+                <h2>About Alaiiva</h2>
+                <p>We are more than just a travel agency. We provide end-to-end travel experiences, from carefully curated open trips to deep-dive digital guides and exclusive merchandise. Whether you want to join a group or explore solo, Alaiiva is your compass.</p>
+                <a href="#" class="btn">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="trips" class="container">
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h2>Open Trips</h2>
+            <p>Join our upcoming adventures. Limited seats available!</p>
+        </div>
+        <div class="grid-3">
+            <div class="card">
+                <div class="img-placeholder">Trip Image</div>
+                <h3>Sailing Komodo 3D2N</h3>
+                <p>Status: <strong>Open (3 Seats Left)</strong></p>
+                <a href="#" class="btn">View Details</a>
+            </div>
+            <div class="card">
+                <div class="img-placeholder">Trip Image</div>
+                <h3>Sumba Explore</h3>
+                <p>Status: <strong>Fully Booked</strong></p>
+                <a href="#" class="btn">Join Waitlist</a>
+            </div>
+            <div class="card">
+                <div class="img-placeholder">Trip Image</div>
+                <h3>Raja Ampat Dive</h3>
+                <p>Status: <strong>Open (5 Seats Left)</strong></p>
+                <a href="#" class="btn">View Details</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="custom" style="background-color: #e9e9e9;">
+        <div class="container" style="text-align: center;">
+            <h2>Customized Itinerary</h2>
+            <p>Want to travel your way? Fill out our form, and our experts will craft a personalized journey just for you.</p>
+            <div class="img-placeholder" style="height: 150px; max-width: 600px; margin: 0 auto 20px auto;">Interactive Request Form Placeholder</div>
+            <a href="#" class="btn">Start Planning</a>
+        </div>
+    </section>
+
+    <section id="digital" class="container">
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h2>Digital Products</h2>
+            <p>Downloadable travel guides curated by local experts.</p>
+        </div>
+        <div class="grid-3">
+            <div class="card digital-card">
+                <div class="img-placeholder">E-Book Cover</div>
+                <h3>Women Explore Aceh (1 Week)</h3>
+                <p>A compact 7-day guide covering the safest and most scenic spots for female travelers in Aceh.</p>
+                <a href="#" class="btn">Buy & Download</a>
+            </div>
+            <div class="card digital-card">
+                <div class="img-placeholder">E-Book Cover</div>
+                <h3>Women Explore Aceh (1 Month)</h3>
+                <p>An immersive 30-day itinerary blending culture, nature, and deep local experiences.</p>
+                <a href="#" class="btn">Buy & Download</a>
+            </div>
+            <div class="card digital-card">
+                <div class="img-placeholder">E-Book Cover</div>
+                <h3>Women Explore Aceh (3 Months)</h3>
+                <p>The ultimate slow-travel guide for digital nomads and long-term female explorers in Aceh.</p>
+                <a href="#" class="btn">Buy & Download</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="courses" class="container">
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h2>Join Courses</h2>
+            <p>Learn the art of travel planning, photography, and survival skills.</p>
+        </div>
+        <div class="grid-2">
+            <div class="card">
+                <div class="img-placeholder" style="height: 150px;">Course Thumbnail</div>
+                <h3>Travel Photography 101</h3>
+                <p>Online Course | Starts next week</p>
+                <a href="#" class="btn">Enroll Now</a>
+            </div>
+            <div class="card">
+                <div class="img-placeholder" style="height: 150px;">Course Thumbnail</div>
+                <h3>How to Build a Custom Itinerary</h3>
+                <p>Video On-Demand | Lifetime Access</p>
+                <a href="#" class="btn">Enroll Now</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="shop" class="container">
+        <div style="text-align: center; margin-bottom: 40px;">
+            <h2>Merchandise</h2>
+            <p>Bring a piece of Alaiiva wherever you go.</p>
+        </div>
+        <div class="grid-3">
+            <div class="card">
+                <div class="img-placeholder">Product Image</div>
+                <h3>Alaiiva Signature T-Shirt</h3>
+                <p>Apparel</p>
+                <a href="#" class="btn">Add to Cart</a>
+            </div>
+            <div class="card">
+                <div class="img-placeholder">Product Image</div>
+                <h3>Travel Tumbler</h3>
+                <p>Accessories</p>
+                <a href="#" class="btn">Add to Cart</a>
+            </div>
+            <div class="card">
+                <div class="img-placeholder">Product Image</div>
+                <h3>Waterproof Drybag</h3>
+                <p>Gear</p>
+                <a href="#" class="btn">Add to Cart</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <h2>Alaiiva</h2>
+            <p>&copy; 2026 Alaiiva Travel Agency. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
